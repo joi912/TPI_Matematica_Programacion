@@ -24,7 +24,7 @@ print(Matriz_M, Matriz_C)
 
 print("---Consigna 1---")
 
-#Interseccion AB (de las listas de la consigna 1)
+#Intersección AB (de las listas de la consigna 1)
 #Elementos de ambos vectores que se repiten
 interseccion_AB=[]
 
@@ -213,7 +213,7 @@ print("Matriz resultante del producto T = M * C:")
 for fila in T:
     print(" ", fila)
 
-# Determinar si la matriz M es simétrica (M == M_transpuesta)
+# Determinar si la matriz M es simétrica
 es_simetrica = True
 for i in range(filas):
     for j in range(columnas):
