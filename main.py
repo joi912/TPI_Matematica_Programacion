@@ -162,7 +162,7 @@ print("Usuarios No Críticos:", usuarios_no_criticos)
 
 print("---Consigna3---")
 
-# 3.1. Tiempo promedio de ejecución por función (Promedio por FILA de M)
+# Tiempo promedio de ejecución por función (Promedio por FILA de M)
 print("Tiempo promedio de ejecución por función:")
 for i in range(len(Matriz_M)):
     suma_fila = 0
@@ -171,7 +171,7 @@ for i in range(len(Matriz_M)):
     promedio_fila = suma_fila / len(Matriz_M[i])
     print(f"  Función {i+1}: {promedio_fila:.2f} ms")
 
-# 3.2. Tiempo promedio de ejecución por servidor (Promedio por COLUMNA de M)
+# Tiempo promedio de ejecución por servidor (Promedio por COLUMNA de M)
 print("Tiempo promedio de ejecución por servidor:")
 columnas = len(Matriz_M[0])
 filas = len(Matriz_M)
@@ -182,7 +182,7 @@ for j in range(columnas):
     promedio_columna = suma_columna / filas
     print(f"  Servidor {j+1}: {promedio_columna:.2f} ms")
 
-# 4. Calcular la matriz transpuesta de M (Intercambiar filas por columnas)
+# Calcular la matriz transpuesta de M (Intercambiar filas por columnas)
 M_transpuesta = []
 for j in range(columnas):
     nueva_fila = []
@@ -194,7 +194,7 @@ print("Matriz Transpuesta de M:")
 for fila in M_transpuesta:
     print(" ", fila)
 
-# 5. Calcular el producto matricial T = M * C
+# Calcular el producto matricial T = M * C
 # Inicializamos la matriz T de tamaño 3x3 llena de ceros de manera limpia
 T = [
     [0, 0, 0],
@@ -202,8 +202,8 @@ T = [
     [0, 0, 0]
 ]
 
-for i in range(len(Matriz_M)):          # Recorre filas de M
-    for j in range(len(Matriz_C[0])): # Recorre columnas de C
+for i in range(len(Matriz_M)): # Recorro filas de M
+    for j in range(len(Matriz_C[0])): # Recorro columnas de C
         suma_producto = 0
         for k in range(len(Matriz_C)): # Multiplicación término a término
             suma_producto += Matriz_M[i][k] * Matriz_C[k][j]
@@ -213,7 +213,7 @@ print("Matriz resultante del producto T = M * C:")
 for fila in T:
     print(" ", fila)
 
-# 8. Determinar si la matriz M es simétrica (M == M_transpuesta)
+# Determinar si la matriz M es simétrica (M == M_transpuesta)
 es_simetrica = True
 for i in range(filas):
     for j in range(columnas):
@@ -225,7 +225,7 @@ if es_simetrica:
 else:
     print("La matriz M NO es simétrica.")
 
-# 9. Calcular el determinante de M (Matriz 3x3 mediante la Regla de Sarrus)
+# Calcular el determinante de M (Matriz 3x3 mediante la Regla de Sarrus)
 # M = [[a, b, c], [d, e, f], [g, h, i]]
 a, b, c = Matriz_M[0][0], Matriz_M[0][1], Matriz_M[0][2]
 d, e, f = Matriz_M[1][0], Matriz_M[1][1], Matriz_M[1][2]
